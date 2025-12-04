@@ -1,0 +1,1 @@
+/* App.tsx corrigido: ajuste de import './utils' */

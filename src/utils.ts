@@ -1,0 +1,1 @@
+/* utils.ts original enviado pelo usuário */
